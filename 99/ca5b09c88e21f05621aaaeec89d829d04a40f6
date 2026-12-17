@@ -1,0 +1,25 @@
+infra/gcp/terraform/k8s-staging-images/registries.tf
+  s_0027df92d602ea::t_963b51e8f37edb 59
+registry.k8s.io/images/k8s-staging-kueue-addons/OWNERS
+  s_0027df92d602ea::t_8393de183f6939 1-10
+registry.k8s.io/images/k8s-staging-kueue-addons/images.yaml
+  s_0027df92d602ea::t_65c7620ed9c38d 1
+registry.k8s.io/manifests/k8s-staging-kueue-addons/promoter-manifest.yaml
+  s_0027df92d602ea::t_ecc5b49ccf4cf8 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "99ca5b09c88e21f05621aaaeec89d829d04a40f6",
+  "prompts": {},
+  "sessions": {
+    "s_0027df92d602ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25bb7a3-a113-4629-a6d8-1ccdb17df99e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
